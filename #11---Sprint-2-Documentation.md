@@ -4,4 +4,8 @@ Our aim for sprint 2 is to deliver a functioning and running program that will i
 
 In order to implement such program, it had to divided into two main teams - front end and back end. For the front end, Wissam and Rami will be in charge in designing the user interface using HTML, CSS, and Angular. Furthermore, Noaman and Michael worked on the back end using Python language.
 
- 
+At the meeting that was held on Saturday February 8th, every group presented their progress in their code. Rami and Wissam started with the main structure of the CSS and HTML files for the profile and login pages. This will set theme what will be consistent throughout all the pages that the user will use. 
+
+As for the other group, Noaman and Michael decomposed down user story into tasks. They worked on how a user can create an account. Additionally, they worked on how a user can post a picture anytime they want. 
+
+Another meeting will be held on Thursday February 13th to merge our codes together and create a fully working code. Additionally, we will test the code to see if it will work during the demo on Friday February 14th. 
