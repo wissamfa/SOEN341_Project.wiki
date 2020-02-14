@@ -9,4 +9,4 @@
 * 
 
 ## Additional Documents 
-* 
+* [Feature List](https://github.com/wissamfa/SOEN341_Project/wiki/Feature)
