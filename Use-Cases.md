@@ -1,4 +1,3 @@
-## Use Cases
 Use Case | Case ID | Actor | Description | Pre-Condition
 -- | -- | -- | -- | --
 Sign up | 001 | Any user | Any user should be able to create his private account | The user should have access to the application with internet connection
