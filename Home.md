@@ -11,3 +11,4 @@
 
 ## Additional Documents 
 * [Feature List](https://github.com/wissamfa/SOEN341_Project/wiki/Feature)
+* [Use Cases](https://github.com/wissamfa/SOEN341_Project/wiki/Use-Cases)
