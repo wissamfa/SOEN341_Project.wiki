@@ -1,6 +1,6 @@
-**Date:** 2020-01-23
-**Duration:** 6:30 - 9:00
-**Present:** Rami Ajam,Mickael Bou-Samra, Mohamad-Noaman Fawaz, Wissam Fallouh
+**Date:** 2020-01-23<br/>
+**Duration:** 6:30 - 9:00<br/>
+**Present:** Rami Ajam, Mickael Bou-Samra, Mohamad-Noaman Fawaz, Wissam Fallouh<br/>
 **Absent:** Kinan Hamouda 
 ***
 
