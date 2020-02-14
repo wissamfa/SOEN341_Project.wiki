@@ -5,9 +5,9 @@
 * 
 
 ## Meeting Minutes: 
-* 
-* 
-* 
+* [Meeting #1 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%231-Minutes)
+* [Meeting #2 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%232-Minutes)
+* [Meeting #3 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%233-Minutes)
 * 
 
 ## Additional Documents 
