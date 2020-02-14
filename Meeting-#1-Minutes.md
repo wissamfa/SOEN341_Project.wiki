@@ -22,5 +22,5 @@
 * Created High-level user stories for the 3 man core features. 
 
 
-Documented by: Mohamad-Noaman Fawaz
-Edited by: Rami Ajam
+**Documented by:** Mohamad-Noaman Fawaz<br/>
+**Edited by:** Rami Ajam
