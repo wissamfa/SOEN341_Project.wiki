@@ -16,5 +16,5 @@
 * Created user stories for the add-on features for sprint 3 
  
 
-Documented by: Rami Ajam
+**Documented by:** Rami Ajam<br/>
  
