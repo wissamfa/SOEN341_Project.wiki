@@ -15,5 +15,5 @@
 * Created Issues for the user stories, and organized them into projects with milestones and assignees. 
 
  
-Documented by: Mohamad-Noaman Fawaz
+Documented by: Mohamad-Noaman Fawaz<br/>
 Edited by: Rami Ajam
