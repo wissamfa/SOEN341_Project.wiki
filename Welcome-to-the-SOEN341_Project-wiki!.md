@@ -1,5 +1,5 @@
 ## Helpful Documents: 
-* 
+* [Making a pull request](https://github.com/wissamfa/SOEN341_Project/wiki/Making-a-pull-request)
 * 
 
 ## Meeting Minutes: 
