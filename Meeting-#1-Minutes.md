@@ -2,6 +2,8 @@
 **Duration:** 6:30 - 9:00
 **Present:** Rami Ajam,Mickael Bou-Samra, Mohamad-Noaman Fawaz, Wissam Fallouh
 **Absent:** Kinan Hamouda 
+***
+
 
 **What was done**
 
