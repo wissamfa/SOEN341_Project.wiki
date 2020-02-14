@@ -10,5 +10,5 @@
 * [Meeting #4 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%234-Minutes)
 
 ## Additional Documents 
-* [Feature List](https://github.com/wissamfa/SOEN341_Project/wiki/Feature)
+* [Features list](https://github.com/wissamfa/SOEN341_Project/wiki/Feature-List)
 * [Use Cases](https://github.com/wissamfa/SOEN341_Project/wiki/Use-Cases)
