@@ -4,7 +4,6 @@
 **Absent:** Kinan Hamouda 
 ***
 
-
 **What was done**
 
 The team had its first meeting in the Concordia Webster Library on Wednesday January 29th around 6:30 pm.
