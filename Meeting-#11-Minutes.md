@@ -15,5 +15,7 @@
   - Front-end: Wissam connected the back-end functionality of the login and register to the buttons found on the register and login pages   
   - Back-end: Rami, Noaman, and Michael implemented the posting a picture feature were the user is able to post on his timeline either a picture with description, a picture without a description, or just a post with sentences and no pictures.
 
+* The back-end team gave their code to Wissam to work on connecting the back-end functionality to the front end page of the website for posting a picture.
+
 **Documented by:** Rami Ajam<br/>
  
