@@ -12,7 +12,13 @@
 * [Meeting #6 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%236-Minutes)
 * [Meeting #7 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%237-Minutes)
 * [Meeting #8 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%238-Minutes)
-* [Meeting #9 Minutes ](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%239-Minutes)
+* [Meeting #9 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%239-Minutes)
+* [Meeting #10 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%2310-Minutes)
+* [Meeting #11 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%2311-Minutes)
+* [Meeting #12 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%2312-Minutes)
+* [Meeting #13 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%2313-Minutes)
+* [Meeting #14 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%2314-Minutes)
+* [Meeting #15 Minutes](https://github.com/wissamfa/SOEN341_Project/wiki/Meeting-%2315-Minutes)
 
 ## Additional Documents 
 * [Features list](https://github.com/wissamfa/SOEN341_Project/wiki/Feature-List)
